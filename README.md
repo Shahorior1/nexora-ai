@@ -173,6 +173,7 @@ under ~2.4k characters per call by its anonymous relay.
 ## Deployment
 
 Live on Vercel Hobby (free, personal): **https://nexora-ai-six-ebon-73.vercel.app**
+Source on GitHub: **https://github.com/Shahorior1/nexora-ai** (`main` is connected to the existing Vercel project for automatic production deployments).
 
 The deployment needs **no environment variables** — Pollinations is keyless.
 Functions run in the Node.js runtime; streaming generation, staged multi-page

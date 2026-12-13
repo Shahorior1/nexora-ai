@@ -149,6 +149,8 @@
       ZIP export downloaded (3,545 bytes); project survived reload
 - [x] Responsive redeploy to the same URL: 5 routes × 11 viewports = 55 checks,
       zero horizontal overflow; deployed mobile E2E create/edit/ZIP all green
+- [x] GitHub: https://github.com/Shahorior1/nexora-ai (`main`) — secret scan clean,
+      `.env.example` only, Vercel Git integration connected for auto deployments
 
 ---
 
